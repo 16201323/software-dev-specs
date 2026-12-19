@@ -1,0 +1,4 @@
+interface:
+  display_name: "个人软件开发规范"
+  short_description: "跨平台软件的需求访谈、架构选型、开发验收与发布，覆盖图形和无界面工具"
+  default_prompt: "使用 $software-dev-specs 规划我的软件项目，先梳理目标、设备和运行环境，再推荐可能遗漏的功能。"
