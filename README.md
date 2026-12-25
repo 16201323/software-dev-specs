@@ -77,6 +77,7 @@
 | [运行日志](software-dev-specs/references/logging.md) | 默认每次运行独立记录，五级日志、毫秒时间戳、敏感信息脱敏和过期清理 |
 | [Git 与授权](software-dev-specs/references/git.md) | 始终维护一套源码，禁止复制 V1、V2、V3 目录开发。区分提交、推送、标签与发布授权 |
 | [版本、打包与升级](software-dev-specs/references/release.md) | 三段式版本号、根目录一键打包、各平台交付形式与更新渠道 |
+| [在线更新](software-dev-specs/references/online-update.md) | 更新源选择、签名校验、安全安装、失败回退和发布验收，附 [CNB 实测示例](software-dev-specs/references/online-update-cnb.md) |
 | [测试与验收](software-dev-specs/references/testing.md) | 按实际风险验证，区分静态检查、模拟环境、真机和正式发布包 |
 | [中文 README 模板](software-dev-specs/references/readme.md) | 下载与运行说明、真实截图或命令示例、配置、排障及构建方法 |
 

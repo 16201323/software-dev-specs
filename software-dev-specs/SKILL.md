@@ -1,6 +1,6 @@
 ---
 name: software-dev-specs
-description: 从零规划、开发、迭代或发布个人工作和生活软件时使用，适用于单平台和跨平台的桌面、移动、Web、小程序、插件、嵌入式应用、命令行工具、脚本、定时任务和后台服务。也适用于按个人规范补齐项目目标、中文交互、打包、在线升级或 GitHub Releases。一次性处理数据及无关的局部修复无需启动完整流程。
+description: 从零规划、开发、迭代或发布个人工作和生活软件时使用，适用于单平台和跨平台的桌面、移动、Web、小程序、插件、嵌入式应用、命令行工具、脚本、定时任务和后台服务。也适用于按个人规范补齐项目目标、中文交互、打包、在线升级、GitHub Releases 或 CNB 发行附件。一次性处理数据及无关的局部修复无需启动完整流程。
 ---
 
 # 个人软件开发规范
@@ -21,4 +21,4 @@ description: 从零规划、开发、迭代或发布个人工作和生活软件�
 3. **方案设计**：按[架构规范](references/architecture.md)选择技术栈与最低充分架构，按[环境规范](references/environment.md)主动补齐并验证工具。按[交互规范](references/interaction.md)设计入口，涉及图形设计时按交互规范判断是否调用 `ui-ux-pro-max`，无界面先定调用示例、输入输出与失败行为。
 4. **软件开发**：修改前读 [AI 编程规范](references/ai-coding.md)并核对 Git 差异。按架构规范编写精简、有充分中文注释的代码。先验证关键难点，跑通一条真实路径，再补齐需求。落实[配置与数据保护](references/configuration.md)、[运行日志](references/logging.md)，边开发边验证。
 5. **测试验收**：按[验收规范](references/testing.md)验证实际改动，说明结果、限制和未验证项。
-6. **打包发布**：按[版本与发布](references/release.md)生成并验证成品。上传前按[中文 README 模板](references/readme.md)核对说明，按 Git 授权执行。
+6. **打包发布**：按[版本与发布](references/release.md)生成并验证成品。涉及自行分发的在线更新时，从设计阶段起按[在线更新流程](references/online-update.md)执行。上传前按[中文 README 模板](references/readme.md)核对说明，按 Git 授权执行。
